@@ -42,7 +42,7 @@ let package = Package(
         ),
         .binaryTarget(
             name: "TaxGoogleAdmobAdapter",
-            url: "https://github.com/taurusxteam/taurusx-admob-adapter-swift-package/releases/download/1.3.3/TaxGoogleAdmobAdapter..zip",
+            url: "https://github.com/taurusxteam/taurusx-admob-adapter-swift-package/releases/download/1.3.3/TaxGoogleAdmobAdapter.zip",
             checksum: "764a1b9b25ace061d13e81e88fb793166fabf01ff89a929e8b33d8f8d1d61233"
         )
     ]
