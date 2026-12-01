@@ -2,10 +2,6 @@
 
 An iOS adapter for integrating TaurusX ads with Google AdMob, distributed through Swift Package Manager.
 
-> [!IMPORTANT]
-> The public CocoaPods Specs repository will permanently become read-only on **December 2, 2026**, preventing publication of new versions through that repository.
->
-> To continue receiving adapter updates, we recommend using Swift Package Manager (SPM). This is the dedicated SPM distribution repository for the TaurusX Google AdMob Adapter.
 
 ## Requirements
 
